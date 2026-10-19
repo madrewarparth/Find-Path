@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+.env
+
+# MongoDB local databases and diagnostic logs
+mongodb_data/
+local_mongo_data/
+
+# Uploads (verification photos / test files)
+private_uploads/verification_photos/*
+!private_uploads/verification_photos/.gitkeep
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
