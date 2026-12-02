@@ -26,3 +26,17 @@ private_uploads/verification_photos/*
 .DS_Store
 Thumbs.db
 *.swp
+
+# DevOps sensitive files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+*.pem
+*.key
+.env
+.aws/
+crash.log
+*.tfvarsc
